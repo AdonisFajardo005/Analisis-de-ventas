@@ -1,0 +1,11 @@
+fecha,producto,categoria,precio,cantidad,ciudad
+2024-01-01,Leche,Lacteos,1200,3,Nicoya
+2024-01-02,Pan,Panaderia,800,5,Nicoya
+2024-01-03,Huevos,Lacteos,1500,2,Santa Cruz
+2024-01-03,Arroz,Granos,900,4,Liberia
+2024-01-04,Frijoles,Granos,1000,3,Nicoya
+2024-01-05,Leche,Lacteos,1200,2,Santa Cruz
+2024-01-06,Pan,Panaderia,800,6,Liberia
+2024-01-07,Huevos,Lacteos,1500,3,Nicoya
+2024-01-08,Arroz,Granos,900,5,Santa Cruz
+2024-01-09,Frijoles,Granos,1000,4,Liberia
